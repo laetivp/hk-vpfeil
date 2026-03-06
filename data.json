@@ -1,0 +1,338 @@
+{
+  "trip": {
+    "title": "HK Trip for Mami, Papi & Florentine",
+    "people": [
+      "Mami",
+      "Papi",
+      "Florentine"
+    ],
+    "homeBase": "15 Middle Gap Road, The Peak, Hong Kong",
+    "dates": {
+      "start": "2026-10-15",
+      "end": "2026-10-22"
+    }
+  },
+  "days": [
+    {
+      "date": "2026-10-15",
+      "label": "Thu 15 Oct – Arrival",
+      "items": [
+        {
+          "time": "17:15",
+          "title": "Arrival (HKG)",
+          "mapQuery": "Hong Kong International Airport"
+        },
+        {
+          "title": "Pick-up by Jeffrey"
+        },
+        {
+          "title": "Dinner at home"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "label": "Fri 16 Oct – Wan Chai → TST",
+      "items": [
+        {
+          "title": "Bus down to Wan Chai (Wu Chung House)",
+          "mapQuery": "Wu Chung House, Wan Chai"
+        },
+        {
+          "title": "Lee Tung Avenue",
+          "mapQuery": "Lee Tung Avenue"
+        },
+        {
+          "title": "Wan Chai Wet Market",
+          "mapQuery": "Wan Chai Market"
+        },
+        {
+          "title": "Southorn Playground (Tai Chi)",
+          "mapQuery": "Southorn Playground"
+        },
+        {
+          "title": "Star Ferry to TST",
+          "mapQuery": "Star Ferry Pier, Central"
+        },
+        {
+          "title": "William Cheng Shirts",
+          "mapQuery": "William Cheng & Son, Tsim Sha Tsui"
+        },
+        {
+          "title": "Bakehouse Egg Tarts",
+          "mapQuery": "Bakehouse, Wan Chai"
+        },
+        {
+          "title": "Kowloon Park",
+          "mapQuery": "Kowloon Park"
+        },
+        {
+          "title": "The Peninsula (lobby walk)",
+          "mapQuery": "The Peninsula Hong Kong"
+        },
+        {
+          "title": "Alto Drinks (rooftop)",
+          "mapQuery": "ALTO Bar & Grill, Causeway Bay",
+          "notes": "Low‑key because of hockey"
+        },
+        {
+          "title": "Or: Home (Florentine)"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "label": "Sat 17 Oct – Hockey & CWB",
+      "items": [
+        {
+          "title": "Brunch @ home"
+        },
+        {
+          "title": "Down to Happy Valley (HV)",
+          "mapQuery": "Happy Valley, Hong Kong"
+        },
+        {
+          "title": "Hockey game",
+          "mapQuery": "Hong Kong Football Club"
+        },
+        {
+          "title": "Causeway Bay – Aunties under the bridge",
+          "mapQuery": "Causeway Bay"
+        },
+        {
+          "title": "Victoria Park",
+          "mapQuery": "Victoria Park, Hong Kong"
+        },
+        {
+          "title": "Shopping CWB (Times Square)",
+          "mapQuery": "Times Square, Causeway Bay"
+        },
+        {
+          "title": "Dinner at HKFC",
+          "mapQuery": "Hong Kong Football Club"
+        },
+        {
+          "title": "Drinks / Freeflow with friends"
+        },
+        {
+          "title": "Flo + Laetitia continue"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "label": "Sun 18 Oct – Boating",
+      "items": [
+        {
+          "title": "Boating (very likely)",
+          "mapQuery": "Victoria Harbour, Hong Kong"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "label": "Mon 19 Oct – West Kowloon & Markets",
+      "items": [
+        {
+          "title": "Office lunch with boss"
+        },
+        {
+          "title": "Thai-ger (Lai Chi Kok)",
+          "mapQuery": "Thai-ger, Lai Chi Kok"
+        },
+        {
+          "title": "Sham Shui Po electronics market",
+          "mapQuery": "Apliu Street, Sham Shui Po"
+        },
+        {
+          "title": "Temple Street Night Market (Jordan)",
+          "mapQuery": "Temple Street Night Market"
+        },
+        {
+          "title": "Mong Kok Ladies Market",
+          "mapQuery": "Ladies Market, Mong Kok"
+        },
+        {
+          "title": "Dinner @ home"
+        },
+        {
+          "title": "Braemar Hill hike",
+          "mapQuery": "Braemar Hill, Hong Kong",
+          "notes": "cooler than Peak"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "label": "Tue 20 Oct – TST & Museums",
+      "items": [
+        {
+          "title": "Lunch at Biergarten (TST)",
+          "mapQuery": "Biergarten, Tsim Sha Tsui"
+        },
+        {
+          "title": "Between school (Sai Wan Ho) & work",
+          "mapQuery": "Sai Wan Ho"
+        },
+        {
+          "title": "Pick up William Cheng shirts?",
+          "mapQuery": "William Cheng & Son, Tsim Sha Tsui"
+        },
+        {
+          "title": "(Optional) HK Maritime Museum",
+          "mapQuery": "Hong Kong Maritime Museum"
+        },
+        {
+          "title": "Dinner @ home"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "label": "Wed 21 Oct – Chill & Horse Racing",
+      "items": [
+        {
+          "title": "Chill day"
+        },
+        {
+          "title": "Dinner @ home"
+        },
+        {
+          "title": "Happy Valley Racecourse – Horse race & bets",
+          "mapQuery": "Happy Valley Racecourse"
+        },
+        {
+          "title": "Flo + Laetitia: Ladies Night"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "label": "Thu 22 Oct – Central & More",
+      "items": [
+        {
+          "title": "Central day",
+          "mapQuery": "Central, Hong Kong"
+        },
+        {
+          "title": "Nanay Massage",
+          "mapQuery": "Nanay Massage Hong Kong"
+        },
+        {
+          "title": "Eric’s noodles (now in Central)",
+          "mapQuery": "Eric's Kitchen, Central Hong Kong"
+        },
+        {
+          "title": "(Optional) Shenzhen"
+        },
+        {
+          "title": "Stanley Market",
+          "mapQuery": "Stanley Market"
+        },
+        {
+          "title": "Jebsen Office",
+          "mapQuery": "Jebsen Group, Hong Kong"
+        }
+      ]
+    }
+  ],
+  "guide": {
+    "title": "hk guide by laeti 🫶🏻",
+    "sections": [
+      {
+        "name": "Food",
+        "items": [
+          "Egg tarts – Bakehouse (touristy but good)",
+          "Elephant Grounds – great breakfast",
+          "Genki Sushi – best matcha, no milk",
+          "Shake Shack – ask for herb mayonnaise at the counter",
+          "Eric (now Central) – noodles, have the number",
+          "Egg waffle – corner shop Wan Chai big crossing",
+          "Pizza Project / Dough Bros – pizza",
+          "7-Eleven – long smoothies",
+          "Ichiran – ramen",
+          "Biergarten TST",
+          "HKFC dinner"
+        ]
+      },
+      {
+        "name": "Transport",
+        "items": [
+          "Star Ferry (Wan Chai or Central → TST)",
+          "Ding Ding (tram) – pay when you get off",
+          "MTR",
+          "Bus 15 to The Peak & Central",
+          "Taxi: flag down, cash only, minimum 29 HKD, keep English simple"
+        ]
+      },
+      {
+        "name": "Markets",
+        "items": [
+          "Sham Shui Po – electronics, cameras",
+          "Ladies Market – trinkets, bags, scarves (Mong Kok)",
+          "Jordan Temple Street Night Market – food & knick‑knacks",
+          "Central street stalls – take the tram",
+          "Stanley Market – different vibe, great pashminas"
+        ]
+      },
+      {
+        "name": "Shopping",
+        "items": [
+          "Causeway Bay – walk everything (Times Square!)",
+          "Central",
+          "Lai Chi Kok – HK Industrial Centre (less recommended)",
+          "G.O.D. – beautiful stationery / notebooks",
+          "Cottis On – clothes",
+          "Zara, H&M etc. of course"
+        ]
+      },
+      {
+        "name": "Nightlife",
+        "items": [
+          "Lan Kwai Fong clubs: Faye, Cassio, Cassdao, Trilogy (house/trance)",
+          "Le Boudoir & Iron Fairies – pop classics",
+          "Carnegies (Wan Chai)",
+          "Le Jardines (dance bar) – boycotted by us",
+          "Bars: Varga Lounge, Peel Street in general, those under Jardines, Mr Wong",
+          "Alto – rooftop"
+        ]
+      },
+      {
+        "name": "Beaches & Islands",
+        "items": [
+          "Repulse Bay",
+          "Shek O",
+          "Sai Kung",
+          "Lamma Island (ferry)"
+        ]
+      },
+      {
+        "name": "General Tips",
+        "items": [
+          "Pay everything with Octopus card; still carry some cash",
+          "Escalator rule: walk left, stand right",
+          "On MTR: always stand up for elderly; follow floor arrows",
+          "Avoid Central/Causeway Bay/TST/Admiralty 17:00–19:00",
+          "No littering or jaywalking – high fines",
+          "Look closely – Hong Kong is to be experienced, not just sight‑seen",
+          "Wan Chai Blue House – walk up and explore the area",
+          "Wednesdays Happy Valley horse race (watch for free; bet for fun)",
+          "Avoid Peak on weekends or go by taxi; do the Peak Circle Walk",
+          "Do Freeflows (all‑you‑can‑drink ~HKD 170–200)",
+          "Visit a Chinese pharmacy – interesting",
+          "Causeway Bay: aunties banish bad spirits for HKD 50",
+          "Always haggle at markets – stop when they get mad 😉",
+          "Avenue of Stars in TST – nice waterfront walk near The Peninsula",
+          "Light show is overrated but ok",
+          "Dragon's Back hike if energetic",
+          "Big Buddha / Lantau / Macau if time allows",
+          "HK Maritime Museum at Central Pier",
+          "ChargeSpot app for power banks everywhere",
+          "Freeflows! e.g., ALTO",
+          "For questions: +49 01607021818",
+          "Have fun 🇭🇰🇭🇰"
+        ]
+      }
+    ]
+  }
+}

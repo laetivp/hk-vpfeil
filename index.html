@@ -1,0 +1,46 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HK Trip – Laetitia</title>
+  <link rel="stylesheet" href="./assets/style.css"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <div class="logo">
+      <h1 id="tripTitle">HK Trip</h1>
+      <div id="tripMeta" class="trip-meta"></div>
+    </div>
+    <div id="days" class="days"></div>
+    <div class="actions">
+      <button class="btn primary" onclick="STATE.tab='itinerary'; switchTab('itinerary')">Itinerary</button>
+      <button class="btn" onclick="STATE.tab='guide'; switchTab('guide')">HK Guide</button>
+      <button class="btn link" onclick="STATE.selectedDate=DATA.days[0].date; renderMain()">Today</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="hero"><div class="overlay"></div><h2>Hong Kong with Laetitia</h2></div>
+
+    <div class="topbar">
+      <div id="tab_itinerary" class="tab active" onclick="switchTab('itinerary')">Itinerary</div>
+      <div id="tab_guide" class="tab" onclick="switchTab('guide')">HK Guide</div>
+      <div class="spacer"></div>
+      <div class="lock" title="Admin" onclick="toggleAdmin()">🔒</div>
+    </div>
+
+    <div class="content" id="content"></div>
+
+    <div id="adminPanel" class="content" style="display:none"></div>
+
+    <div class="footer">Made for Mami, Papi & Florentine · Apple Maps links · Notes saved on device (local only).</div>
+  </main>
+</div>
+<script src="./assets/app.js"></script>
+</body>
+</html>
