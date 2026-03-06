@@ -28,7 +28,12 @@ html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.
 
 .main{display:flex;flex-direction:column}
 .hero{position:relative;height:220px;background:url('./assets/hero.jpg') center/cover no-repeat;border-bottom:1px solid #202435}
-.hero .overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,13,18,.7),rgba(11,13,18,.2))}
+.hero .overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(11,13,18,.7),rgba(11,13,18,.2));
+  pointer-events:none; /* <— WICHTIG: Overlay lässt Klicks durch */
+}
 .hero h2{position:absolute;bottom:16px;left:20px;margin:0;font-size:28px;text-shadow:0 6px 20px rgba(0,0,0,.5)}
 
 .topbar{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid #202435;background:#0e1220}
